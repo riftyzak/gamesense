@@ -6,3 +6,4 @@ coverage
 .DS_Store
 scripts/out
 test/visual/.cache
+dist-prototype
